@@ -1,4 +1,6 @@
--- Secured by a dedicated protection system custom-made by Siw
+# -- Secured by a dedicated protection system custom-made by Siw
+
+
 return (function(...)
 local _I01lOl1,_IOl0lI0,_l1lOIO0,_lllOl10,_lOIOIIl,_lll111I,_l0l00l1=bit32.bxor,bit32.rshift,string.byte,string.char,table.unpack,table.concat,string.sub
 local function _O01lIlI(s,alp)
