@@ -1,5 +1,4 @@
--- Secured by a dedicated protection system custom-made by Siw
-
+-- Protected with VD Luau VM Obfuscator
 return (function(...)
 local _O01lIlI,_IlIl0II,_OIIII1l,_lO001lI,_IIO01I0,_llO1IIl,_O01011I=bit32.bxor,bit32.rshift,string.byte,string.char,table.unpack,table.concat,string.sub
 local function _IIOOOI1(s,alp)
